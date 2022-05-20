@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki de PHPBones.
+# Welcome to the PHPBones wiki.
 
-Ici, vous pourrez retrouver la documentation officielle du projet.
-Retrouvez-les différentes pages disponibles à droite.
+Here you can find the official documentation of the project.
+Find the different pages available on the right.
